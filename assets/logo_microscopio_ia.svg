@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1626" />
+      <stop offset="50%" stop-color="#080C15" />
+      <stop offset="100%" stop-color="#030509" />
+    </linearGradient>
+
+    <!-- Outer Rim Metallic Gradient -->
+    <linearGradient id="metalRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <!-- Neon Cyan & Bio Glow Gradient -->
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F2FE" />
+      <stop offset="100%" stop-color="#4FACFE" />
+    </linearGradient>
+
+    <!-- AI Neural Gradient (Purple to Cyan) -->
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7F00FF" />
+      <stop offset="50%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#00FFA3" />
+    </linearGradient>
+
+    <!-- Core Cell Gradient -->
+    <radialGradient id="cellGlow" cx="48%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#E0F7FA" stop-opacity="1" />
+      <stop offset="25%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#00B4D8" stop-opacity="0.6" />
+      <stop offset="85%" stop-color="#7B2CBF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#10002B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Lens Glass Reflection -->
+    <linearGradient id="glassSheen" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="70%" stop-color="#00F2FE" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Ambient Center Glow Filter -->
+    <filter id="glowFilter" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="35" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="intenseGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18" result="blur1" />
+      <feGaussianBlur stdDeviation="45" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. SQUIRCLE ICON CONTAINER (Standard Android/iOS 1024x1024 with r=224) -->
+  <rect x="32" y="32" width="960" height="960" rx="224" ry="224" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="4" />
+
+  <!-- Background Ambient Glow Behind Lens -->
+  <circle cx="512" cy="512" r="320" fill="#00E5FF" opacity="0.07" filter="url(#glowFilter)" />
+  <circle cx="512" cy="512" r="200" fill="#7F00FF" opacity="0.08" filter="url(#glowFilter)" />
+
+  <!-- 2. MICROMETER FOCUS RING (Precision notches on outer perimeter) -->
+  <g stroke="#334155" stroke-width="3" opacity="0.75">
+    <!-- 12 Dial tick marks around perimeter -->
+    <line x1="512" y1="162" x2="512" y2="182" />
+    <line x1="512" y1="842" x2="512" y2="862" />
+    <line x1="162" y1="512" x2="182" y2="512" />
+    <line x1="842" y1="512" x2="862" y2="512" />
+    <line x1="264" y1="264" x2="278" y2="278" />
+    <line x1="760" y1="264" x2="746" y2="278" />
+    <line x1="264" y1="760" x2="278" y2="746" />
+    <line x1="760" y1="760" x2="746" y2="746" />
+    <line x1="205" y1="380" x2="223" y2="385" />
+    <line x1="819" y1="380" x2="801" y2="385" />
+    <line x1="205" y1="644" x2="223" y2="639" />
+    <line x1="819" y1="644" x2="801" y2="639" />
+  </g>
+
+  <!-- 3. MICROSCOPE OBJECTIVE CHASSIS (Outer Ring) -->
+  <circle cx="512" cy="512" r="330" fill="none" stroke="url(#metalRim)" stroke-width="12" />
+  <circle cx="512" cy="512" r="300" fill="#090E17" stroke="#1E293B" stroke-width="3" />
+  
+  <!-- Glowing Cyan Precision Caliper Ring -->
+  <circle cx="512" cy="512" r="270" fill="none" stroke="url(#neonCyan)" stroke-width="4.5" opacity="0.85" filter="url(#intenseGlow)" />
+  <circle cx="512" cy="512" r="245" fill="#05080E" stroke="#101A2B" stroke-width="2" />
+
+  <!-- 4. AI NEURAL NETWORK / SYNAPSE CONSTELLATION -->
+  <g stroke="url(#neonCyan)" stroke-width="2" opacity="0.55">
+    <line x1="380" y1="360" x2="450" y2="420" />
+    <line x1="450" y1="420" x2="574" y2="380" />
+    <line x1="574" y1="380" x2="650" y2="450" />
+    <line x1="650" y1="450" x2="620" y2="580" />
+    <line x1="620" y1="580" x2="520" y2="640" />
+    <line x1="520" y1="640" x2="410" y2="590" />
+    <line x1="410" y1="590" x2="380" y2="470" />
+    <line x1="380" y1="470" x2="450" y2="420" />
+    <!-- Cross links to center -->
+    <line x1="450" y1="420" x2="512" y2="512" stroke="#7F00FF" stroke-width="2.5" opacity="0.7" />
+    <line x1="574" y1="380" x2="512" y2="512" stroke="#00FFA3" stroke-width="2.5" opacity="0.7" />
+    <line x1="620" y1="580" x2="512" y2="512" stroke="#00E5FF" stroke-width="2.5" opacity="0.7" />
+    <line x1="410" y1="590" x2="512" y2="512" stroke="#7F00FF" stroke-width="2.5" opacity="0.7" />
+  </g>
+
+  <!-- Neural Nodes (Glowing Dots) -->
+  <circle cx="380" cy="360" r="8" fill="#00FFA3" filter="url(#intenseGlow)" />
+  <circle cx="450" cy="420" r="7" fill="#00E5FF" filter="url(#intenseGlow)" />
+  <circle cx="574" cy="380" r="9" fill="#00F2FE" filter="url(#intenseGlow)" />
+  <circle cx="650" cy="450" r="8" fill="#7F00FF" filter="url(#intenseGlow)" />
+  <circle cx="620" cy="580" r="8.5" fill="#00FFA3" filter="url(#intenseGlow)" />
+  <circle cx="520" cy="640" r="7.5" fill="#00E5FF" filter="url(#intenseGlow)" />
+  <circle cx="410" cy="590" r="8" fill="#7F00FF" filter="url(#intenseGlow)" />
+  <circle cx="380" cy="470" r="7" fill="#00F2FE" filter="url(#intenseGlow)" />
+
+  <!-- 5. OPTICAL RETICLE / FOCUS CROSSHAIRS -->
+  <g stroke="#00E5FF" stroke-width="3" opacity="0.8">
+    <!-- North -->
+    <line x1="512" y1="285" x2="512" y2="335" />
+    <!-- South -->
+    <line x1="512" y1="689" x2="512" y2="739" />
+    <!-- West -->
+    <line x1="285" y1="512" x2="335" y2="512" />
+    <!-- East -->
+    <line x1="689" y1="512" x2="739" y2="512" />
+    <!-- Corner alignment brackets -->
+    <path d="M 390 350 L 370 350 L 370 370" fill="none" stroke="#4FACFE" stroke-width="2.5" />
+    <path d="M 634 350 L 654 350 L 654 370" fill="none" stroke="#4FACFE" stroke-width="2.5" />
+    <path d="M 370 654 L 370 674 L 390 674" fill="none" stroke="#4FACFE" stroke-width="2.5" />
+    <path d="M 654 654 L 654 674 L 634 674" fill="none" stroke="#4FACFE" stroke-width="2.5" />
+  </g>
+
+  <!-- 6. CORE BIOLOGICAL CELL / MICROORGANISM (Under the lens) -->
+  <!-- Outer cellular membrane with organic pseudopods -->
+  <path d="M 512 372 
+           C 570 372, 630 405, 645 460 
+           C 660 515, 635 580, 590 615 
+           C 545 650, 475 660, 430 625 
+           C 385 590, 375 525, 395 465 
+           C 415 405, 460 372, 512 372 Z"
+        fill="url(#cellGlow)"
+        stroke="#00FFA3"
+        stroke-width="3.5"
+        filter="url(#intenseGlow)" />
+
+  <!-- Internal Cell Organelles / DNA core -->
+  <circle cx="505" cy="505" r="48" fill="#FFFFFF" opacity="0.95" filter="url(#intenseGlow)" />
+  <circle cx="505" cy="505" r="32" fill="#00F2FE" opacity="0.85" />
+  <circle cx="495" cy="495" r="14" fill="#FFFFFF" opacity="0.9" />
+
+  <!-- Micro-vesicles / cytoplasmic particles -->
+  <circle cx="455" cy="480" r="9" fill="#00FFA3" opacity="0.8" />
+  <circle cx="560" cy="470" r="11" fill="#7F00FF" opacity="0.85" />
+  <circle cx="545" cy="555" r="10" fill="#00E5FF" opacity="0.8" />
+  <circle cx="465" cy="565" r="8.5" fill="#00FFA3" opacity="0.75" />
+
+  <!-- 7. OPTICAL GLASS SHEEN & DIAGONAL LENS REFLECTION -->
+  <path d="M 320 280 
+           C 420 220, 604 220, 704 280 
+           C 630 350, 480 430, 300 470 
+           C 285 410, 300 340, 320 280 Z"
+        fill="url(#glassSheen)" />
+
+  <!-- Tiny lens specular point -->
+  <circle cx="430" cy="380" r="6" fill="#FFFFFF" opacity="0.75" />
+</svg>

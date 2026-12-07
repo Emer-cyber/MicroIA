@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MicroIA</string>
+    <string name="facebook_app_id">2579458729196362</string>
+    <string name="fb_login_protocol_scheme">fb2579458729196362</string>
+    <string name="facebook_client_token">a973dedc1017fb86ef0fbbfb1557d0c1</string>
+</resources>

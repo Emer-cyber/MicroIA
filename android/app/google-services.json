@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "812065220311",
+    "project_id": "microai-b72a8",
+    "storage_bucket": "microai-b72a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812065220311:android:8043090f9b84be3c2ef292",
+        "android_client_info": {
+          "package_name": "com.example.innovacion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812065220311-842cc972tdetb0vnf7j8a3bfir4hjipv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.innovacion",
+            "certificate_hash": "f62794e70ed38ddec6e617e1aea5c012b6f747e1"
+          }
+        },
+        {
+          "client_id": "812065220311-492b8fvp5q0qhj3ea878lo6m8jeqln9i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWiGy97qW8gCzJ-uQ7dt8bzN5xTjbU4cI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812065220311-492b8fvp5q0qhj3ea878lo6m8jeqln9i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
